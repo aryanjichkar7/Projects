@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MYfolio | Aryan Jichkar</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="style.css">
+    
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <div class="ambient-shape shape-1"></div>
+    <div class="ambient-shape shape-2"></div>
+
+    <nav>
+        <a href="#" class="logo">portfolio.</a>
+        <div class="hamburger" id="hamburger"><i class="fas fa-bars"></i></div>
+        <ul class="nav-links" id="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#resume">Resume</a></li>
+            <li><a href="#projects">Work</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><button class="theme-toggle" id="theme-toggle"><i class="fas fa-moon"></i></button></li>
+        </ul>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Aryan Jichkar</h1>
+            <h2>Creative <br> Web Developer.</h2>
+            <p>Crafting digital Software & Web experiences with focus on motion and usability.</p>
+            <div class="btn-group">
+                <a href="#projects" class="btn">View Work</a>
+                <a href="#resume" class="btn btn-outline">My Resume</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="reveal">
+        <div class="section-header">
+            <h2>About Me</h2>
+        </div>
+        <div class="about-grid">
+            <div class="about-img-container">
+                <div class="about-img-placeholder">
+                    <img src="#" alt="">
+                </div>
+            </div>
+            <div class="about-text">
+                <p>I am a Computer Science student with an interest in programming and web development. I enjoy building projects that help me improve my skills. I am always eager to learn new technologies and grow as a developer.</p>
+                <p>When I'm not coding, I'm exploring new design trends, reading sci-fi, or hiking.</p>
+                <div style="margin-top: 2rem;">
+                    <h3>Tech Stack</h3>
+                    <p style="margin-top: 0.5rem;">Python, HTML, CSS, JavaScript</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="resume" class="reveal">
+        <div class="section-header">
+            <h2>Education</h2>
+            <p>My professional journey.</p>
+        </div>
+
+        <div class="resume-container">
+            <div class="resume-download-btn-container">
+                <a href="/Users/aryanjichkar/Downloads/web dev /Aryan_portfolio/assets/Aryan's Resume.pdf" download class="btn">
+                    <i class="fas fa-download" style="margin-right: 8px;"></i> Download Resume
+                </a>
+            </div>
+
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">2022 - 2026</div>
+                    <div class="timeline-content">
+                        <h3>Bachelor of Technology in Computer Science (IoT)</h3>
+                        <h4>Yeshwantrao Chavan College of Engineering</h4>
+                        <p>Currently pursuing my degree with a focus on Internet of Things and Embedded Systems. Expected to graduate in 2026.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">2020 - 2022</div>
+                    <div class="timeline-content">
+                        <h3> Higher Secondary Certificate (HSC) </h3>
+                        <h4>Taywade College</h4>
+                        <p>Completed my HSC with a focus on Science. Actively participated in coding clubs and tech fairs.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">2010 - 2020</div>
+                    <div class="timeline-content">
+                        <h3>Secondary School Certificate (SSC)</h3>
+                        <h4>MKH Sancheti Public School</h4>
+                        <p>Completed my schooling, which helped shape my academic fundamentals and discipline.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="reveal">
+        <div class="section-header">
+            <h2>My Projects</h2>
+        </div>
+        <div class="projects-grid">
+            <div class="project-card">
+                <h3>RAAHI – Travel Booking Web App</h3>
+                <p>A comprehensive platform for booking and managing travel itineraries.</p>
+                <a href="https://main.d3tp7eyqdfdkla.amplifyapp.com/" class="project-link">View Project &rarr;</a>
+            </div>
+            <div class="project-card">
+                <h3>Arduino RFID Access Control with Ultrasonic Object Detection</h3>
+                <p>A security system that uses RFID and ultrasonic sensors for access control.</p>
+                <a href="#" class="project-link">View Project &rarr;</a>
+            </div>
+            <div class="project-card">
+                <h3>Movie Recommendation System</h3>
+                <p>Python-based tool utilizing collaborative filtering to suggest movies.</p>
+                <a href="https://d3r58tudx2fyut.cloudfront.net/" class="project-link">View Project &rarr;</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="reveal">
+        <div class="section-header">
+            <h2>Let's Connect</h2>
+        </div>
+        <form class="contact-form">
+            <input type="text" placeholder="Name" required>
+            <input type="email" placeholder="Email" required>
+            <textarea rows="5" placeholder="Message" required></textarea>
+            <button type="submit" class="btn" style="width:100%">Send Message</button>
+        </form>
+    </section>
+    
+    <footer>
+        
+    </footer>
+
+</body>
+</html>
